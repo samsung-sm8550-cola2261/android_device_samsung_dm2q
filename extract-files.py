@@ -44,7 +44,7 @@ blob_fixups: blob_fixups_user_type = {
 }  # fmt: skip
 
 module = ExtractUtilsModule(
-    'dm1q',
+    'dm2q',
     'samsung',
     blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,

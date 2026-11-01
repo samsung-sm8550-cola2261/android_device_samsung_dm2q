@@ -4,8 +4,8 @@
 //
 
 prebuilt_etc {
-    name: "init.dm1q.rc",
-    src: "init.dm1q.rc",
+    name: "init.dm2q.rc",
+    src: "init.dm2q.rc",
     sub_dir: "init/hw",
     vendor: true,
 }
