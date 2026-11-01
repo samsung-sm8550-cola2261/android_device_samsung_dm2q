@@ -19,7 +19,7 @@ TARGET_SCREEN_WIDTH := 1080
 
 # Display config (stock DDC renamed to live unique display id)
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/display/displayconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630947059332006275.xml
+    $(LOCAL_PATH)/configs/display/displayconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630947118961383299.xml
 
 # FlipFlap
 PRODUCT_PACKAGES += \
@@ -27,7 +27,7 @@ PRODUCT_PACKAGES += \
 
 # Init
 PRODUCT_PACKAGES += \
-    init.dm1q.rc
+    init.dm2q.rc
 
 # Namespaces
 PRODUCT_SOONG_NAMESPACES += \
@@ -35,13 +35,13 @@ PRODUCT_SOONG_NAMESPACES += \
 
 # Overlays
 PRODUCT_PACKAGES += \
-    ApertureResDm1q \
-    FlipFlapResDm1q \
-    FrameworksResDm1q \
-    LineageResDm1q \
-    SettingsProviderResDm1q \
-    SystemUIResDm1q \
-    WifiResTargetDm1q
+    ApertureResDm2q \
+    FlipFlapResDm2q \
+    FrameworksResDm2q \
+    LineageResDm2q \
+    SettingsProviderResDm2q \
+    SystemUIResDm2q \
+    WifiResTargetDm2q
 
 # Power
 PRODUCT_COPY_FILES += \
@@ -61,4 +61,4 @@ PRODUCT_PACKAGES += \
 $(call inherit-product, device/samsung/sm8550-common/common.mk)
 
 # Inherit from the proprietary files makefile.
-$(call inherit-product, vendor/samsung/dm1q/dm1q-vendor.mk)
+$(call inherit-product, vendor/samsung/dm2q/dm2q-vendor.mk)
