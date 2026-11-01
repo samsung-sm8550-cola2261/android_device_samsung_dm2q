@@ -1,5 +1,5 @@
 # All unpinned blobs are extracted from S916BXXS8EZA1
-# All pinned blobs are extracted from S9110ZCS6EZA1
+# All pinned blobs are extracted from S9160ZHS6EZA1
 
 # ACDB
 vendor/etc/audconf/OPEN/acdb_cal.acdb:vendor/etc/acdbdata/kalama_mtp/acdb_cal.acdb
@@ -257,9 +257,9 @@ vendor/firmware/CAMERA_ICP.elf
 vendor/firmware/CAMERA_ICP.mbn
 vendor/firmware/CAMERA_ICP.mdt
 vendor/firmware/CAMERA_ICP_170.elf
-vendor/firmware/CAMERA_ICP.b20:odm/firmware/CAMERA_ICP.b20|d09f0b72cb46ad18f6e7be4804dc8c19928f1aa5
-vendor/firmware/CAMERA_ICP.mbn:odm/firmware/CAMERA_ICP.mbn|97e4b37865972cd7bed3d4c58bcb39410a11cebe
-vendor/firmware/CAMERA_ICP.mdt:odm/firmware/CAMERA_ICP.mdt|97b96dad396e963603899515327af8e12d5ff680
+vendor/firmware/CAMERA_ICP.b20:odm/firmware/CAMERA_ICP.b20|b7035f8a6501bd7c0575790affc18d8c7436af58
+vendor/firmware/CAMERA_ICP.mbn:odm/firmware/CAMERA_ICP.mbn|f59e4a3d7b45b8e8a5a00e8b5ebe8cfa929f0aaf
+vendor/firmware/CAMERA_ICP.mdt:odm/firmware/CAMERA_ICP.mdt|ed7808fe6ae07b04d966253d26ac92000f08e5b8
 
 # Display calibration data
 vendor/etc/display/qdcm_calib_data_DM2_S6E3FAC_AMB655AY01.json
@@ -287,9 +287,9 @@ vendor/firmware/evass.b18
 vendor/firmware/evass.b19
 vendor/firmware/evass.mbn
 vendor/firmware/evass.mdt
-vendor/firmware/evass.b19:odm/firmware/evass.b19|02cdcbf55f011b75a3e98cdb143c400d301eae84
-vendor/firmware/evass.mbn:odm/firmware/evass.mbn|2cebfa793a843e6bfef48bad0cc46a4d63e54141
-vendor/firmware/evass.mdt:odm/firmware/evass.mdt|57dfe9111b16f90a70fd48a8c5d16e09dec0137d
+vendor/firmware/evass.b19:odm/firmware/evass.b19|fbcdffef0cd1ddfad1f64b18e5711485cffa5dea
+vendor/firmware/evass.mbn:odm/firmware/evass.mbn|3ff02119de9eb6ad6329f590aad6434b4580953c
+vendor/firmware/evass.mdt:odm/firmware/evass.mdt|7a5138444b04a44997322d06b4bbb5bbf8c8c3dd
 
 # Fingerprint
 vendor/lib64/libsfp_sensor.so
@@ -305,9 +305,9 @@ vendor/firmware/a740_zap.b02
 vendor/firmware/a740_zap.mbn
 vendor/firmware/a740_zap.mdt
 vendor/firmware/gmu_gen70200.bin
-vendor/firmware/a740_zap.b02:odm/firmware/a740_zap.b02|cbb723f5b9c39c315dfe292134c59db5c7db05c5
-vendor/firmware/a740_zap.mbn:odm/firmware/a740_zap.mbn|d093fc67ffd7f8fdd4eed30d5900c408f6607415
-vendor/firmware/a740_zap.mdt:odm/firmware/a740_zap.mdt|d3dd54d675ca2b31545e281c4c258e7885dc7954
+vendor/firmware/a740_zap.b02:odm/firmware/a740_zap.b02|d35d07bcb46c4a6c3e698649355cbddabf130206
+vendor/firmware/a740_zap.mbn:odm/firmware/a740_zap.mbn|11391352041c93edae60f7d910a4d471b563e0a7
+vendor/firmware/a740_zap.mdt:odm/firmware/a740_zap.mdt|396e1274600e36495a119c943dc1908f0f320d9a
 
 # Media
 vendor/etc/media_profiles_V1_0.xml
@@ -374,7 +374,7 @@ vendor/firmware/vpu30_4v_16mb_unsigned.mbn
 vendor/firmware/vpu30_4v_unsigned.mbn
 vendor/firmware/vpu33_4v.mbn
 vendor/firmware/vpu33_4v_unsigned.mbn
-vendor/firmware/vpu30_4v.mbn:odm/firmware/vpu30_4v.mbn|5f2edb21e3cbbe4a51273f5006c6838d717808c4
+vendor/firmware/vpu30_4v.mbn:odm/firmware/vpu30_4v.mbn|508c29ff04b82ff5581a55eaa180a8ad21f72ff1
 
 # Wifi firmware
 vendor/firmware/Data.msc
